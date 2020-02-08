@@ -1,2 +1,6 @@
-xml/**
+xml/**.xml
 !xml/xml.md
+xml/**/**
+xml/index.xml
+xml/README_8md.xml
+xml/md_README.xml
