@@ -33,7 +33,7 @@
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-<sp/>boost<sp/>:<sp/>`apt<sp/>install<sp/>libboost-all-dev`</highlight></codeline>
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-<sp/>OpenCV:<sp/>`apt<sp/>install<sp/>libopencv-dev`<sp/></highlight></codeline>
 <codeline></codeline>
-<codeline><highlight class="normal">![build<sp/>dependency<sp/>graph](../../doc/deps.png)</highlight></codeline>
+<codeline><highlight class="normal">![build<sp/>dependency<sp/>graph](xml/deps.png)</highlight></codeline>
 <codeline></codeline>
 <codeline></codeline>
 <codeline><highlight class="normal">#<sp/>This<sp/>Project<sp/>Uses:<sp/></highlight></codeline>

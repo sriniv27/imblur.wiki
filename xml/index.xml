@@ -18,6 +18,12 @@
   </compound>
   <compound refid="namespacestd" kind="namespace"><name>std</name>
   </compound>
+  <compound refid="api_8md" kind="file"><name>api.md</name>
+  </compound>
+  <compound refid="Goals_8md" kind="file"><name>Goals.md</name>
+  </compound>
+  <compound refid="Home_8md" kind="file"><name>Home.md</name>
+  </compound>
   <compound refid="README_8md" kind="file"><name>README.md</name>
   </compound>
   <compound refid="main_8cpp" kind="file"><name>main.cpp</name>
@@ -25,7 +31,15 @@
     <member refid="main_8cpp_1a2eed69e71146edffdbeba0d50f19c91b" kind="function"><name>blurFunction</name></member>
     <member refid="main_8cpp_1adacbe0175a79dff748855d8c9839f82b" kind="function"><name>main</name></member>
   </compound>
+  <compound refid="md_doc_api" kind="page"><name>md_doc_api</name>
+  </compound>
+  <compound refid="md_doc_Goals" kind="page"><name>md_doc_Goals</name>
+  </compound>
+  <compound refid="md_doc_Home" kind="page"><name>md_doc_Home</name>
+  </compound>
   <compound refid="md_README" kind="page"><name>md_README</name>
+  </compound>
+  <compound refid="dir_e68e8157741866f444e17edd764ebbae" kind="dir"><name>doc</name>
   </compound>
   <compound refid="dir_68267d1309a1af8e8297ef4c3efbcdba" kind="dir"><name>src</name>
   </compound>
