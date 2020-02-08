@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
  cp ../imblur/README.md Home.md 
- rsync -vr ../imblur/build/xml . 
- rsync -vr ../imblur/build/**.png ./xml/ 
+ rsync -vr ../build/xml . 
+ rsync -vr ../build/**.png ./xml/ 
