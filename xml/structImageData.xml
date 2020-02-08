@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+  <compounddef id="structImageData" kind="struct" language="C++" prot="public">
+    <compoundname>ImageData</compoundname>
+      <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="structImageData_1a09c38df2a82233b34baa63d8c8ed602b" prot="private" static="no" mutable="no">
+        <type>Mat</type>
+        <definition>Mat ImageData::image_</definition>
+        <argsstring></argsstring>
+        <name>image_</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Internal store of the image matrix </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="36" column="13" bodyfile="src/main.cpp" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structImageData_1a495c710189d0d5c29cc5fd20cb1bbbca" prot="private" static="no" mutable="no">
+        <type>string</type>
+        <definition>string ImageData::filename_</definition>
+        <argsstring></argsstring>
+        <name>filename_</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>File path of the input image </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="38" column="16" bodyfile="src/main.cpp" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structImageData_1ab41b032b3efba66292a8de5689c88dad" prot="private" static="no" mutable="no">
+        <type>string</type>
+        <definition>string ImageData::outfilename_</definition>
+        <argsstring></argsstring>
+        <name>outfilename_</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>File path of the output image </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="41" column="16" bodyfile="src/main.cpp" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structImageData_1a9a39c5bb73028596952757bf75f6e7c2" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int ImageData::rows_</definition>
+        <argsstring></argsstring>
+        <name>rows_</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="42" column="13" bodyfile="src/main.cpp" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structImageData_1aa671a1d3fc0d609c7967f5ebd322f560" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int ImageData::cols_</definition>
+        <argsstring></argsstring>
+        <name>cols_</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="43" column="13" bodyfile="src/main.cpp" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="public-func">
+      <memberdef kind="function" id="structImageData_1a6f6a3ac1dbac736dde9ae3ac09e30b6e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Mat</type>
+        <definition>Mat ImageData::image</definition>
+        <argsstring>()</argsstring>
+        <name>image</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="46" column="13" bodyfile="src/main.cpp" bodystart="46" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="function" id="structImageData_1a295bd05c142fc718d45bf3a5641bcf83" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>string</type>
+        <definition>string ImageData::filename</definition>
+        <argsstring>()</argsstring>
+        <name>filename</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="50" column="16" bodyfile="src/main.cpp" bodystart="50" bodyend="54"/>
+      </memberdef>
+      <memberdef kind="function" id="structImageData_1aa4857c6fc40da69d339575e35ce68c68" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>string</type>
+        <definition>string ImageData::outfilename</definition>
+        <argsstring>()</argsstring>
+        <name>outfilename</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="55" column="16" bodyfile="src/main.cpp" bodystart="55" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="structImageData_1ac804cea29ee666314df2f658bc10e077" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int ImageData::rows</definition>
+        <argsstring>()</argsstring>
+        <name>rows</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of rows of the smoothing kernel. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="61" column="13" bodyfile="src/main.cpp" bodystart="61" bodyend="64"/>
+      </memberdef>
+      <memberdef kind="function" id="structImageData_1a60afcc42ffd2c0340e974d9bcfff7a2d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int ImageData::cols</definition>
+        <argsstring>()</argsstring>
+        <name>cols</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of columns of the smoothing kernel </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="66" column="13" bodyfile="src/main.cpp" bodystart="66" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="function" id="structImageData_1a91ead46fdc2f9dc94c21cd17dfc65595" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ImageData::ImageData</definition>
+        <argsstring>(string _filename, string _outfilename)</argsstring>
+        <name>ImageData</name>
+        <param>
+          <type>string</type>
+          <declname>_filename</declname>
+        </param>
+        <param>
+          <type>string</type>
+          <declname>_outfilename</declname>
+        </param>
+        <briefdescription>
+<para>Construct a new Image Data object. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>filename_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para></para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>outfilename_</parametername>
+</parameternamelist>
+<parameterdescription>
+<para></para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="77" column="9" bodyfile="src/main.cpp" bodystart="77" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="structImageData_1ab245a1c3f2c9e67a9352eff7d4f8849b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ImageData::load_image</definition>
+        <argsstring>()</argsstring>
+        <name>load_image</name>
+        <briefdescription>
+<para>load the image from the stored filename. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Mat </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/main.cpp" line="89" column="14" bodyfile="src/main.cpp" bodystart="89" bodyend="93"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+<para>Container to hold user-facing information of the image. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/main.cpp" line="33" column="1" bodyfile="src/main.cpp" bodystart="32" bodyend="94"/>
+    <listofallmembers>
+      <member refid="structImageData_1a60afcc42ffd2c0340e974d9bcfff7a2d" prot="public" virt="non-virtual"><scope>ImageData</scope><name>cols</name></member>
+      <member refid="structImageData_1aa671a1d3fc0d609c7967f5ebd322f560" prot="private" virt="non-virtual"><scope>ImageData</scope><name>cols_</name></member>
+      <member refid="structImageData_1a295bd05c142fc718d45bf3a5641bcf83" prot="public" virt="non-virtual"><scope>ImageData</scope><name>filename</name></member>
+      <member refid="structImageData_1a495c710189d0d5c29cc5fd20cb1bbbca" prot="private" virt="non-virtual"><scope>ImageData</scope><name>filename_</name></member>
+      <member refid="structImageData_1a6f6a3ac1dbac736dde9ae3ac09e30b6e" prot="public" virt="non-virtual"><scope>ImageData</scope><name>image</name></member>
+      <member refid="structImageData_1a09c38df2a82233b34baa63d8c8ed602b" prot="private" virt="non-virtual"><scope>ImageData</scope><name>image_</name></member>
+      <member refid="structImageData_1a91ead46fdc2f9dc94c21cd17dfc65595" prot="public" virt="non-virtual"><scope>ImageData</scope><name>ImageData</name></member>
+      <member refid="structImageData_1ab245a1c3f2c9e67a9352eff7d4f8849b" prot="public" virt="non-virtual"><scope>ImageData</scope><name>load_image</name></member>
+      <member refid="structImageData_1aa4857c6fc40da69d339575e35ce68c68" prot="public" virt="non-virtual"><scope>ImageData</scope><name>outfilename</name></member>
+      <member refid="structImageData_1ab41b032b3efba66292a8de5689c88dad" prot="private" virt="non-virtual"><scope>ImageData</scope><name>outfilename_</name></member>
+      <member refid="structImageData_1ac804cea29ee666314df2f658bc10e077" prot="public" virt="non-virtual"><scope>ImageData</scope><name>rows</name></member>
+      <member refid="structImageData_1a9a39c5bb73028596952757bf75f6e7c2" prot="private" virt="non-virtual"><scope>ImageData</scope><name>rows_</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

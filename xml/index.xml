@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.8.17">
+  <compound refid="structImageData" kind="struct"><name>ImageData</name>
+    <member refid="structImageData_1a09c38df2a82233b34baa63d8c8ed602b" kind="variable"><name>image_</name></member>
+    <member refid="structImageData_1a495c710189d0d5c29cc5fd20cb1bbbca" kind="variable"><name>filename_</name></member>
+    <member refid="structImageData_1ab41b032b3efba66292a8de5689c88dad" kind="variable"><name>outfilename_</name></member>
+    <member refid="structImageData_1a9a39c5bb73028596952757bf75f6e7c2" kind="variable"><name>rows_</name></member>
+    <member refid="structImageData_1aa671a1d3fc0d609c7967f5ebd322f560" kind="variable"><name>cols_</name></member>
+    <member refid="structImageData_1a6f6a3ac1dbac736dde9ae3ac09e30b6e" kind="function"><name>image</name></member>
+    <member refid="structImageData_1a295bd05c142fc718d45bf3a5641bcf83" kind="function"><name>filename</name></member>
+    <member refid="structImageData_1aa4857c6fc40da69d339575e35ce68c68" kind="function"><name>outfilename</name></member>
+    <member refid="structImageData_1ac804cea29ee666314df2f658bc10e077" kind="function"><name>rows</name></member>
+    <member refid="structImageData_1a60afcc42ffd2c0340e974d9bcfff7a2d" kind="function"><name>cols</name></member>
+    <member refid="structImageData_1a91ead46fdc2f9dc94c21cd17dfc65595" kind="function"><name>ImageData</name></member>
+    <member refid="structImageData_1ab245a1c3f2c9e67a9352eff7d4f8849b" kind="function"><name>load_image</name></member>
+  </compound>
+  <compound refid="namespacecv" kind="namespace"><name>cv</name>
+  </compound>
+  <compound refid="namespacestd" kind="namespace"><name>std</name>
+  </compound>
+  <compound refid="README_8md" kind="file"><name>README.md</name>
+  </compound>
+  <compound refid="main_8cpp" kind="file"><name>main.cpp</name>
+    <member refid="main_8cpp_1afe552df474f61530557f85876f0437fa" kind="function"><name>blurFunction</name></member>
+    <member refid="main_8cpp_1a2eed69e71146edffdbeba0d50f19c91b" kind="function"><name>blurFunction</name></member>
+    <member refid="main_8cpp_1adacbe0175a79dff748855d8c9839f82b" kind="function"><name>main</name></member>
+  </compound>
+  <compound refid="md_README" kind="page"><name>md_README</name>
+  </compound>
+  <compound refid="dir_68267d1309a1af8e8297ef4c3efbcdba" kind="dir"><name>src</name>
+  </compound>
+</doxygenindex>

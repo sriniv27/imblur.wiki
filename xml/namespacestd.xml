@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+  <compounddef id="namespacestd" kind="namespace" language="C++">
+    <compoundname>std</compoundname>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>see here for documentation on using boost::program_options: <ulink url="https://www.boost.org/doc/libs/1_64_0/doc/html/program_options.html">https://www.boost.org/doc/libs/1_64_0/doc/html/program_options.html</ulink> see here for doc: <ulink url="https://www.boost.org/doc/libs/1_64_0/doc/html/program_options.html">https://www.boost.org/doc/libs/1_64_0/doc/html/program_options.html</ulink> </para>
+    </detaileddescription>
+    <location file="src/main.cpp" line="26" column="1"/>
+  </compounddef>
+</doxygen>

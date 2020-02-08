@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.8.17">
+  <compounddef id="md_README" kind="page">
+    <compoundname>md_README</compoundname>
+    <title>Screen-locker</title>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><bold>Pipeline status <ndash/> master</bold><image type="html" name="badge.svg?branch=master" inline="yes"></image>
+</para>
+<para><bold>pipeline status <ndash/> development</bold><image type="html" name="badge.svg?branch=development" inline="yes"></image>
+</para>
+<para>An incredibly heavy implementation of a program to take a screencap, blur it, and lock the session using said image as the lockscreen background.</para>
+<para>The core program is outlined in <ref refid="main_8cpp" kindref="compound">main.cpp</ref> and provides the imblur executable. </para>
+<sect1 id="md_README_1autotoc_md1">
+<title>Installation</title>
+<para><programlisting><codeline><highlight class="normal">$<sp/>git<sp/>clone<sp/>https://gitlab.com/sugas182/screen-locker.git<sp/>screen-locker</highlight></codeline>
+<codeline><highlight class="normal">$<sp/>cd<sp/>screen-locker/<sp/></highlight></codeline>
+<codeline><highlight class="normal">$<sp/>cmake<sp/>-B<sp/>build<sp/></highlight></codeline>
+<codeline><highlight class="normal">$<sp/>cmake<sp/>--build<sp/>build<sp/>--target<sp/>all<sp/>--<sp/>-j4<sp/></highlight></codeline>
+<codeline><highlight class="normal">$<sp/>cmake<sp/>--install<sp/>build</highlight></codeline>
+</programlisting></para>
+</sect1>
+<sect1 id="md_README_1autotoc_md2">
+<title>Dependencies</title>
+<para>1) <computeroutput>imlib2</computeroutput> to use the <computeroutput>imlib2_grab</computeroutput> function. Any drop-in replacement should be fine. We just need the image. 2) <computeroutput>i3lock</computeroutput> or similar screen-locker that can accept an image to be used as background. See <ulink url="./screen-lock"><computeroutput>screen-lock</computeroutput></ulink> and replace <computeroutput>i3lock</computeroutput> with its associated syntax with your screen locker of choice. 3) See <ulink url="./Dockerfile">Dockerfile</ulink> for a minimal ubuntu installation example.<itemizedlist>
+<listitem><para>This project requires the following packages:<itemizedlist>
+<listitem><para>boost : <computeroutput>apt install libboost-all-dev</computeroutput></para>
+</listitem><listitem><para>OpenCV: <computeroutput>apt install libopencv-dev</computeroutput></para>
+</listitem></itemizedlist>
+</para>
+</listitem></itemizedlist>
+</para>
+<para><image type="html" name="deps.png" inline="yes"></image>
+</para>
+</sect1>
+<sect1 id="md_README_1autotoc_md3">
+<title>This Project Uses:</title>
+<para><ulink url="https://github.com/gabime/spdlog">spdlog</ulink>: A <bold>fast</bold> c++ logging library. Install using your <ulink url="https://github.com/gabime/spdlog#package-managers">package manager</ulink>. </para>
+</sect1>
+    </detaileddescription>
+  </compounddef>
+</doxygen>
