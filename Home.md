@@ -26,7 +26,7 @@ $ cmake --install build
         - boost : `apt install libboost-all-dev`
         - OpenCV: `apt install libopencv-dev` 
 
-![build dependency graph](./deps.png)
+![build dependency graph](deps.png)
 
 
 # This Project Uses: 

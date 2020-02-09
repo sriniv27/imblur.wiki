@@ -12,9 +12,10 @@ Container to hold user-facing information of the image.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public inline Mat `[`image`](#structImageData_1a6f6a3ac1dbac736dde9ae3ac09e30b6e)`()` | 
-`public inline string `[`filename`](#structImageData_1a295bd05c142fc718d45bf3a5641bcf83)`()` | 
-`public inline string `[`outfilename`](#structImageData_1aa4857c6fc40da69d339575e35ce68c68)`()` | 
+`public inline cv::Size `[`kernelSize`](#structImageData_1a340830387a8f3ec79e891770b46542e7)`()` | Return the size of the smoothing kernel matrix as a cv::Size using the kernels row and column psecificia.
+`public inline Mat `[`image`](#structImageData_1a6f6a3ac1dbac736dde9ae3ac09e30b6e)`()` | Provide the cv::Mat representation of the stored image.
+`public inline string `[`filename`](#structImageData_1a295bd05c142fc718d45bf3a5641bcf83)`()` | Provide the filepath of the **source** of the stored image.
+`public inline string `[`outfilename`](#structImageData_1aa4857c6fc40da69d339575e35ce68c68)`()` | Provide the file path of the **destination** of the stored image; the stored image will be written to this path.
 `public inline int `[`rows`](#structImageData_1ac804cea29ee666314df2f658bc10e077)`()` | Number of rows of the smoothing kernel.
 `public inline int `[`cols`](#structImageData_1a60afcc42ffd2c0340e974d9bcfff7a2d)`()` | Number of columns of the smoothing kernel
 `public inline  `[`ImageData`](#structImageData_1a91ead46fdc2f9dc94c21cd17dfc65595)`(string _filename,string _outfilename)` | Construct a new Image Data object.
@@ -22,11 +23,33 @@ Container to hold user-facing information of the image.
 
 ## Members
 
+#### `public inline cv::Size `[`kernelSize`](#structImageData_1a340830387a8f3ec79e891770b46542e7)`()` {#structImageData_1a340830387a8f3ec79e891770b46542e7}
+
+Return the size of the smoothing kernel matrix as a cv::Size using the kernels row and column psecificia.
+
+#### Returns
+cv::Size
+
 #### `public inline Mat `[`image`](#structImageData_1a6f6a3ac1dbac736dde9ae3ac09e30b6e)`()` {#structImageData_1a6f6a3ac1dbac736dde9ae3ac09e30b6e}
+
+Provide the cv::Mat representation of the stored image.
+
+#### Returns
+Mat
 
 #### `public inline string `[`filename`](#structImageData_1a295bd05c142fc718d45bf3a5641bcf83)`()` {#structImageData_1a295bd05c142fc718d45bf3a5641bcf83}
 
+Provide the filepath of the **source** of the stored image.
+
+#### Returns
+string
+
 #### `public inline string `[`outfilename`](#structImageData_1aa4857c6fc40da69d339575e35ce68c68)`()` {#structImageData_1aa4857c6fc40da69d339575e35ce68c68}
+
+Provide the file path of the **destination** of the stored image; the stored image will be written to this path.
+
+#### Returns
+string
 
 #### `public inline int `[`rows`](#structImageData_1ac804cea29ee666314df2f658bc10e077)`()` {#structImageData_1ac804cea29ee666314df2f658bc10e077}
 
